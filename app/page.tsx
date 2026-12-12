@@ -34,7 +34,7 @@ export default async function Home() {
         <div className="space-y-6 flex-1 text-center lg:text-left">
           <span className="inline-block uppercase bg-primary/5 rounded-md py-0.5 px-2.5 text-xs font-semibold text-primary font-tech border border-primary/20">Open for work</span>
           <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl text-primary">Hi, I'm PresidentTree94<span className="text-primary animate-pulse">.</span></h1>
-          <p className="text-lg">I build web applications with Next.js, Tailwind, and Typescript. Good at turning ideas into working code. Always open to interesting remote projects or part-time roles.</p>
+          <p className="text-lg">I build web applications with Next.js, Tailwind, and Typescript. Good at turning ideas into working code. Always open to interesting remote projects.</p>
           <div className="flex flex-col sm:flex-row justify-center lg:justify-start items-center gap-4 text-sm font-medium font-tech">
             <a href="https://www.linkedin.com/in/karly-sams-015889347/" target="_blank" rel="noopener noreferrer" className="py-2.5 px-8 flex items-center gap-2 bg-primary text-background shadow-xl rounded-md hover:-translate-y-1 transition-transform"><i className="ri-linkedin-box-line text-lg"></i>LinkedIn</a>
             <a href="https://github.com/PresidentTree94" target="_blank" rel="noopener noreferrer" className="py-2.5 px-8 flex items-center gap-2 border border-primary/20 text-dark-primary shadow-xs rounded-md hover:bg-primary/5 transition-colors"><i className="ri-github-line text-lg"></i>GitHub</a>
